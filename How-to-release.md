@@ -9,6 +9,9 @@
 
 ### Day of release
 * check setup.py and add new version no.
+* Merge release branch into master and dev branch.
+* Create a release tag.
+* Release by using the tag.
 * Release via [PyPI](https://pypi.python.org/pypi/egoio) (if you don't have permissions for this repo, ask someone who does, e.g. @ulfmueller)
    1. The upload requires a `~/.pypirc` file with your PyPI credentials. Mind this: https://mail.python.org/pipermail/distutils-sig/2017-June/030766.html
    2. Make sure you are in `master` branch.
