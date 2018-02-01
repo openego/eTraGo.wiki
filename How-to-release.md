@@ -16,7 +16,7 @@
    1. The upload requires a `~/.pypirc` file with your PyPI credentials. Mind this: https://mail.python.org/pipermail/distutils-sig/2017-June/030766.html
    2. Make sure you are in `master` branch.
    3. (Use `python3 setup.py sdist bdist_wheel` to create the distribution)
-   4. use twine to upload the distribution by `twine upload dist/the_name_of_the_package`
+   4. use twine to upload the distribution by `twine upload dist/eTraGo-x.y.z.tar.gz`
 
 #### Readthedocs
 * In case of mayor changes of the files and folder structure create or update the doc/api files for ReadtheDocs by using `sphinx-apidoc -o api/ ../etrago/`
