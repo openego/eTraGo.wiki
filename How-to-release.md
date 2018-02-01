@@ -15,7 +15,7 @@
 * Release via [PyPI](https://pypi.python.org/pypi/egoio) (if you don't have permissions for this repo, ask someone who does, e.g. @ulfmueller)
    1. The upload requires a `~/.pypirc` file with your PyPI credentials. Mind this: https://mail.python.org/pipermail/distutils-sig/2017-June/030766.html
    2. Make sure you are in `master` branch.
-   (3. Use `python3 setup.py sdist bdist_wheel` to create the distribution)
+   3. (Use `python3 setup.py sdist bdist_wheel` to create the distribution)
    4. use twine to upload the distribution by `twine upload dist/the_name_of_the_package`
 
 #### Readthedocs
