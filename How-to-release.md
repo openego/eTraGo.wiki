@@ -2,7 +2,7 @@
 * Start a reminder issue a few days before the release and label various issues to the release. Leave this issue open until the release is done and close it with a comment to inform the other developers.
 * Create a release branch. Mind the [Dreissen Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
 * Test the examples and start in issue for non working examples.
-* Use empty virtual environment e.g. `virtualenv etrago_env --clear -p python3.5` and install new version
+* Use empty virtual environment e.g. `virtualenv etrago_release --clear -p python3.5` and install the new version from your local folder with `pip3 install /home/.../.../eTraGo --process-dependency-links`
 * Start documentation of release in doc/whatsnew/ v[X]_[Y].rst 
 * ...
 
@@ -24,6 +24,10 @@
 * include new release massage /news file `doc/whatsnew/v[X]_[Y].rst` into `/doc/whatsnew.rst` by adding `.. include:: whatsnew/v[X]_[Y].rst`
 * add new version no. of release in [doc/conf.py](https://github.com/openego/eTraGo/blob/dev/doc/conf.py#L97-L100)
 * ...
+
+#### dependency_links and package_data
+* In case of missing files like *.csv, *.json etc. check our `setup.py` file and add our files to `package_data`
+* In case of wrong installed packages and/or the use of clones and forks use `dependency_links` and read [A](https://mike.zwobble.org/2013/05/adding-git-or-hg-or-svn-dependencies-in-setup-py/) and [B](https://www.eventbrite.com/engineering/packaging-and-releasing-private-python-code-pt-1/). If using a fork make sure the egg version number of your dependency link is different to the original e.g. `#egg=pypsa-0.11.0fork`  
 
 ### Links:
 Based on:
