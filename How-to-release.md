@@ -29,6 +29,15 @@
 * In case of missing files like *.csv, *.json etc. check our `setup.py` file and add our files to `package_data`
 * In case of wrong installed packages and/or the use of clones and forks use `dependency_links` and read [A](https://mike.zwobble.org/2013/05/adding-git-or-hg-or-svn-dependencies-in-setup-py/) and [B](https://www.eventbrite.com/engineering/packaging-and-releasing-private-python-code-pt-1/). If using a fork make sure the egg version number of your dependency link is different to the original e.g. `#egg=pypsa-0.11.0fork`  
 
+#### Testing pypi with test.pypi.org
+* Learn more on: https://packaging.python.org/guides/using-testpypi/
+
+`pip3 install --index-url https://test.pypi.org/simple/ eTraGo --extra-index-url https://pypi.org/simple --process-dependency-links`
+
+
+
+
+
 ### Links:
 Based on:
 [How to release (oemof)](https://github.com/oemof/oemof/wiki)
