@@ -2,7 +2,7 @@
 * Start a reminder issue a few days before the release and label various issues to the release. Leave this issue open until the release is done and close it with a comment to inform the other developers.
 * Create a release branch. Mind the [Dreissen Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
 * Test the examples and start in issue for non working examples.
-* Use empty virtual environment e.g. `virtualenv etrago_release --clear -p python3.5` and install the new version from your local folder with `pip3 install /home/.../.../eTraGo --process-dependency-links`
+* Use empty virtual environment e.g. `virtualenv etrago_release --clear -p python3.5` and install the new version from your local folder with `pip3 install /home/.../.../eGo --process-dependency-links`
 * Start documentation of release in doc/whatsnew/ v[X]_[Y].rst 
 * ...
 
@@ -16,13 +16,13 @@
    1. The upload requires a `~/.pypirc` file with your PyPI credentials. Mind this: https://mail.python.org/pipermail/distutils-sig/2017-June/030766.html
    2. Make sure you are in `master` branch.
    3. (Use `python3 setup.py sdist bdist_wheel` to create the distribution)
-   4. use twine to upload the distribution by `twine upload dist/eTraGo-x.y.z.tar.gz`
+   4. use twine to upload the distribution by `twine upload dist/eGo-x.y.z.tar.gz`
 
 #### Readthedocs
-* In case of mayor changes of the files and folder structure create or update the doc/api files for ReadtheDocs by using `sphinx-apidoc -o api/ ../etrago/`
+* In case of mayor changes of the files and folder structure create or update the doc/api files for ReadtheDocs by using `sphinx-apidoc -o api/ ../ego/`
 * check import of packages and add in case `if not 'READTHEDOCS' in os.environ:    import ...`
 * include new release massage /news file `doc/whatsnew/v[X]_[Y].rst` into `/doc/whatsnew.rst` by adding `.. include:: whatsnew/v[X]_[Y].rst`
-* add new version no. of release in [doc/conf.py](https://github.com/openego/eTraGo/blob/dev/doc/conf.py#L97-L100)
+* add new version no. of release in **doc/conf.py**
 * ...
 
 #### dependency_links and package_data
@@ -38,7 +38,7 @@ In Order to check our setup.py use https://pypi.org/project/collective.checkdocs
 #### Testing pypi with test.pypi.org
 * Learn more on: https://packaging.python.org/guides/using-testpypi/;` pip install restructuredtext_lint`
 
-`pip3 install --index-url https://test.pypi.org/simple/ eTraGo --extra-index-url https://pypi.org/simple --process-dependency-links`
+`pip3 install --index-url https://test.pypi.org/simple/ eGo --process-dependency-links  --extra-index-url https://pypi.org/simple --process-dependency-links`
 
 
 
