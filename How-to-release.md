@@ -29,6 +29,10 @@
 * In case of missing files like *.csv, *.json etc. check our `setup.py` file and add our files to `package_data`
 * In case of wrong installed packages and/or the use of clones and forks use `dependency_links` and read [A](https://mike.zwobble.org/2013/05/adding-git-or-hg-or-svn-dependencies-in-setup-py/) and [B](https://www.eventbrite.com/engineering/packaging-and-releasing-private-python-code-pt-1/). If using a fork make sure the egg version number of your dependency link is different to the original e.g. `#egg=pypsa-0.11.0fork`  
 
+#### Testing and checking setup.py
+In Order to check our setup.py use https://pypi.org/project/collective.checkdocs/ or `python setup.py check -r -s`
+
+
 #### Testing pypi with test.pypi.org
 * Learn more on: https://packaging.python.org/guides/using-testpypi/
 
