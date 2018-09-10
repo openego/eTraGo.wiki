@@ -32,9 +32,11 @@
 #### Testing and checking setup.py
 In Order to check our setup.py use https://pypi.org/project/collective.checkdocs/ or `python setup.py check -r -s`
 
+#### check the README.rst
+`rst-lint README.rst` from https://github.com/twolfson/restructuredtext-lint
 
 #### Testing pypi with test.pypi.org
-* Learn more on: https://packaging.python.org/guides/using-testpypi/
+* Learn more on: https://packaging.python.org/guides/using-testpypi/;` pip install restructuredtext_lint`
 
 `pip3 install --index-url https://test.pypi.org/simple/ eTraGo --extra-index-url https://pypi.org/simple --process-dependency-links`
 
